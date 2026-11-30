@@ -19,8 +19,14 @@ A commit streak banner for your GitHub profile: a painted sunset waterfront with
 5. **Embed the card** in your profile README (`<username>/<username>`):
 
    ```html
-   <img src="https://raw.githubusercontent.com/<username>/github-streak-card/main/assets/streak.svg" alt="Commit streak" width="100%" />
+   <a href="https://github.com/Orischenko/github-streak-card">
+     <img src="https://raw.githubusercontent.com/<username>/github-streak-card/main/assets/streak.svg" alt="Commit streak" width="100%" />
+   </a>
    ```
+
+   Put your GitHub username in place of `<username>`. Keep the `href` as it is: a click on your banner opens this repository, so visitors of your profile can make a card of their own.
+
+Like the card? Give this repository a ⭐
 
 ## Run locally
 
