@@ -52,9 +52,9 @@ GitHub shows which achievements you have, but not how far you are from the next 
 | 🦈 Pull Shark | x3 🥈 | `▓▓▓░░░░░░░░░` 261 / 1024 merged PRs |
 | 🧠 Galaxy Brain | x3 🥈 | `▓▓▓▓▓▓░░░░░░` 16 / 32 accepted answers |
 | ⭐ Starstruck | — | `▓▓▓▓▓▓▓▓░░░░` 10 / 16 stars on top repo |
-| ❤️ Public Sponsor | Default | `▓▓▓▓▓▓▓▓▓▓▓▓` 1 sponsorships · max level |
+| ❤️ Public Sponsor | — | `░░░░░░░░░░░░` 0 / 1 sponsorships |
 
-<sub>Updated automatically via the GitHub GraphQL API · 2026-12-25</sub>
+<sub>Updated automatically via the GitHub GraphQL API · 2026-12-26</sub>
 <!-- ACHIEVEMENTS:END -->
 
 ## License
